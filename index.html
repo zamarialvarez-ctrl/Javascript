@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>What Can JavaScript Do?</h2><br>
+<h2> Task: Make a creative interactive web page that contains the following:
+<ol>
+  <li>Uses Javascript to add HTML content to page.</li>
+  <li>Change an image</li>
+  <li>Changes the CSS</li>
+  <li>Hides the content</li>
+  <li>Display's the content</li>
+</ol>  
+
+<p id="demo1">1.The more you take, the more you leave behind. What am I?
+</p>
+
+<button type="button" onclick="document.getElementById('demo1').innerHTML = 'Footsteps. Or cookies, if you’re sneaking through the kitchen.'">wanna know that bad?</button>
+<p id="demo1">1. I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?
+</p>
+
+<button type="button" onclick="document.getElementById('demo1').innerHTML = 'An echo… or your neighbor’s gossip on a breezy day'">Think you got it right yet?</button>
+
+<h2>Watch this riddle and click on the button to find out the answer!</h2>
+
+<p>Why did the egg hide?</p>
+
+<p>Click the buttons and find out!</p>
+
+<button onclick="document.getElementById('myImage').src='egg.jpg'">The egg!</button>
+
+<img id="myImage" src="egg.jpg" style="width:200px">
+
+<button onclick="document.getElementById('myImage').src='chick.jpg'">The reason it hid!</button>
+<p id="demo2">2. The answer was: It was a little chick.</p>
+
+<button type="button" onclick="document.getElementById('demo2').style.fontSize='35px'">Click Me!</button>
+
+<h2>Read this one</h2>
+
+<p id="demo3">3. Code is like humor: if you have to explain it, it’s probably not that good</p>
+
+<button type="button" onclick="document.getElementById('demo3').style.display='none'">Click Me!</button>
+<h2>I think some of us teens have dark humour, it's actually funny and sad.</h2>
+
+<p id="demo4">4. I have a joke about unemployment… but it never works.</p>
+
+<button type="button" onclick="document.getElementById('demo3').style.display='none'">Click Me!</button>
+
+
+<h2>Wanna hear a javascript joke?</h2>
+
+<p>5. I think it's funny.</p>
+
+<p id="demo5" style="display:none">JavaScript: because who needs types, logic, or sanity when you can have undefined is not a function?</p>
+
+<button type="button" onclick="document.getElementById('demo5').style.display='block'">Click Me!</button>
+
+</body>
+</html>
